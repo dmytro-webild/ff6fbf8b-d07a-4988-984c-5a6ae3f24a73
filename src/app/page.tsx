@@ -158,7 +158,7 @@ export default function LandingPage() {
           name: "Lars Nilsen",
           role: "Regular Guest",
           testimonial: "Best asian food in Lørenskog, hands down. The portions are huge and the staff is wonderful!",
-          imageSrc: "http://img.b2bpic.net/free-photo/friends-eating-pizza-side-view_23-2149872410.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/friends-eating-pizza-side-view_23-2149872410.jpg?_wi=1",
         },
         {
           id: "2",
@@ -186,7 +186,7 @@ export default function LandingPage() {
           name: "Jonas Vinter",
           role: "Food Critic",
           testimonial: "A masterclass in fusion cuisine. The atmosphere is just as impressive as the food.",
-          imageSrc: "http://img.b2bpic.net/free-photo/friends-eating-pizza-side-view_23-2149872410.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/friends-eating-pizza-side-view_23-2149872410.jpg?_wi=2",
         },
       ]}
       title="Loved by locals"
